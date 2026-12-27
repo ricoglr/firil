@@ -2,6 +2,20 @@
 
 Godot 4.6.1 ile yazılmış, özgün 2B platform oyunu. Karakter, dünya, çizimler, müzik ve bölümler bu proje için üretildi.
 
+![Açılış ekranı](docs/ekran/acilis.webp)
+
+## Ekran görüntüleri
+
+| | |
+|---|---|
+| ![1-1 Uyanış Yamaçları](docs/ekran/uyanis-yamaclari.webp) 1-1 Uyanış Yamaçları | ![1-2 Şelale Geçidi](docs/ekran/selale-gecidi.webp) 1-2 Şelale Geçidi |
+| ![1-3 Boğumlu Kökler](docs/ekran/bogumlu-kokler.webp) 1-3 Boğumlu Kökler | ![Boss Boğum](docs/ekran/bogum-boss.webp) Boss: Boğum |
+| ![1-B Yıldız Koşusu](docs/ekran/yildiz-kosusu.webp) 1-B Yıldız Koşusu | ![Dolap](docs/ekran/dolap.webp) Dolap (kostümler) |
+
+Dokunmatik düğmeler, Android emülatöründe:
+
+![Android dokunmatik düğmeler](docs/ekran/android-dokunmatik.webp)
+
 ## Çalıştırma
 
 Godot 4.6.1 ile klasörü açıp F5'e basın ya da:
