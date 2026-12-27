@@ -1,0 +1,8 @@
+.godot/
+build/
+/ios/
+*.keystore
+*.jks
+export_credentials.cfg
+.DS_Store
+/android/
